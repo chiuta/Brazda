@@ -580,5 +580,9 @@
  "k.src": "Summary based on the article “Citind în stele” (Reading the stars) by Adrian Bănuță (column “Misiunea Voyager – 50 de ani”, pp. 016–019), rewritten in our own words.",
  "g.t": "The disc in pictures",
  "g.c": "NASA/JPL archive photographs of the Golden Record, taken from the article cited in step 1. The cover shows the drawings explained there.",
- "s12.29": "A radio message sent to Voyager 1 now takes a day to arrive, and the reply needs another one: two days for a “hello”."
+ "s12.29": "A radio message sent to Voyager 1 now takes a day to arrive, and the reply needs another one: two days for a “hello”.",
+ "rel.t": "See also",
+ "rel.n": "Sister apps about the same mission, equally offline and account-free. These are plain links to other pages: this app makes no network request and sends nothing. (Text AI-assisted.)",
+ "rel.voiajor": "VOIAJOR — simulation of the Voyager 1 and 2 trajectories",
+ "rel.odiseea": "ODISEEA — documentary on Voyager 1 and 2 (2D / 3D SBS)"
 }

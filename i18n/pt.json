@@ -580,5 +580,9 @@
  "k.src": "Resumo baseado no artigo «Citind în stele» (A ler nas estrelas) de Adrian Bănuță (rubrica «Misiunea Voyager – 50 de ani», pp. 016–019), reescrito com palavras próprias.",
  "g.t": "O disco em imagens",
  "g.c": "Fotografias de arquivo NASA/JPL do Disco de Ouro, retiradas do artigo citado no passo 1. A capa mostra os desenhos aí explicados.",
- "s12.29": "Uma mensagem de rádio enviada agora para a Voyager 1 demora um dia a chegar e a resposta outro: dois dias para um «olá»."
+ "s12.29": "Uma mensagem de rádio enviada agora para a Voyager 1 demora um dia a chegar e a resposta outro: dois dias para um «olá».",
+ "rel.t": "Veja também",
+ "rel.n": "Aplicações irmãs sobre a mesma missão, igualmente offline e sem conta. São simples ligações para outras páginas: esta aplicação não faz nenhum pedido de rede e não envia nada. (Texto assistido por IA.)",
+ "rel.voiajor": "VOIAJOR — simulação das trajetórias das Voyager 1 e 2",
+ "rel.odiseea": "ODISEEA — documentário sobre as Voyager 1 e 2 (2D / 3D SBS)"
 }

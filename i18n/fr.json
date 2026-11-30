@@ -580,5 +580,9 @@
  "k.src": "Résumé d’après l’article « Citind în stele » (Lire dans les étoiles) d’Adrian Bănuță (rubrique « Misiunea Voyager – 50 de ani », p. 016–019), réécrit avec nos propres mots.",
  "g.t": "Le disque en images",
  "g.c": "Photographies d’archives NASA/JPL du Disque d’or, tirées de l’article cité à l’étape 1. La pochette montre les dessins expliqués là.",
- "s12.29": "Un message radio envoyé maintenant vers Voyager 1 met un jour à arriver, et la réponse en met un autre : deux jours pour un « allô »."
+ "s12.29": "Un message radio envoyé maintenant vers Voyager 1 met un jour à arriver, et la réponse en met un autre : deux jours pour un « allô ».",
+ "rel.t": "À voir aussi",
+ "rel.n": "Applications sœurs sur la même mission, tout aussi hors ligne et sans compte. Ce sont de simples liens vers d’autres pages : cette application n’émet aucune requête réseau et n’envoie rien. (Texte assisté par IA.)",
+ "rel.voiajor": "VOIAJOR — simulation des trajectoires de Voyager 1 et 2",
+ "rel.odiseea": "ODISEEA — documentaire sur Voyager 1 et 2 (2D / 3D SBS)"
 }

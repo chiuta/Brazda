@@ -1,5 +1,10 @@
 # Jurnal de modificări — BRAZDA
 
+## Nelansat — 2026-11-30
+
+- Secțiune nouă „Vezi și”, în 8 limbi, cu trimiteri către VOIAJOR și ODISEEA (aplicații surori despre aceeași misiune). Sunt simple legături: aplicația nu face nicio cerere de rețea nouă. Textele neromâne sunt asistate de IA.
+
+
 ## 1.8.2 — 2026-11-19
 
 - Butoanele de navigare ale pașilor (pe ecrane late, ≥ 900 px) au acum cel puțin 24 px înălțime, față de 22 px, conform dimensiunii minime a țintei din WCAG 2.2 (criteriul 2.5.8) (constatat de bateria adversarială din 19 noiembrie 2026)

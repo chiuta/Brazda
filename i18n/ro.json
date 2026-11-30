@@ -580,5 +580,9 @@
  "k.src": "Rezumat după articolul „Citind în stele” de Adrian Bănuță (rubrica „Misiunea Voyager – 50 de ani”, pp. 016–019), rescris cu cuvinte proprii.",
  "g.t": "Discul în imagini",
  "g.c": "Fotografii de arhivă NASA/JPL ale Discului de Aur, preluate din articolul citat la pasul 1. Pe capac se văd desenele explicate acolo.",
- "s12.29": "Un mesaj radio trimis acum spre Voyager 1 ajunge într-o zi, iar răspunsul mai are nevoie de încă una: două zile pentru un „alo”."
+ "s12.29": "Un mesaj radio trimis acum spre Voyager 1 ajunge într-o zi, iar răspunsul mai are nevoie de încă una: două zile pentru un „alo”.",
+ "rel.t": "Vezi și",
+ "rel.n": "Aplicații surori despre aceeași misiune, la fel de offline și fără cont. Sunt simple trimiteri către alte pagini: această aplicație nu face nicio cerere de rețea și nu trimite nimic.",
+ "rel.voiajor": "VOIAJOR — simularea traiectoriilor Voyager 1 și 2",
+ "rel.odiseea": "ODISEEA — documentar despre Voyager 1 și 2 (2D / 3D SBS)"
 }
