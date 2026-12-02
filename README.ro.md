@@ -91,4 +91,4 @@ Dacă proiectul îți e util: [Buy Me a Coffee](https://www.buymeacoffee.com/ech
 
 ## Licență
 
-MIT. Vezi `LICENSE`.
+Apache-2.0. Vezi `LICENSE`.

@@ -91,4 +91,4 @@ Se il progetto ti è utile: [Buy Me a Coffee](https://www.buymeacoffee.com/echo.
 
 ## Licenza
 
-MIT. Vedi `LICENSE`.
+Apache-2.0. Vedi `LICENSE`.

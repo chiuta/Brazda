@@ -91,4 +91,4 @@ Ha hasznos számodra a projekt: [Buy Me a Coffee](https://www.buymeacoffee.com/e
 
 ## Licenc
 
-MIT. Lásd a `LICENSE` fájlt.
+Apache-2.0. Lásd a `LICENSE` fájlt.

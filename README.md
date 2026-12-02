@@ -91,4 +91,4 @@ If the project is useful to you: [Buy Me a Coffee](https://www.buymeacoffee.com/
 
 ## Licence
 
-MIT. See `LICENSE`.
+Apache-2.0. See `LICENSE`.

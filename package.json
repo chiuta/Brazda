@@ -3,7 +3,7 @@
   "version": "1.8.2",
   "description": "BRAZDA \u2014 decoder and encoder for the Voyager Golden Record, in one HTML file (8 languages)",
   "private": true,
-  "license": "MIT",
+  "license": "Apache-2.0",
   "scripts": {
     "build:i18n": "python3 tools/build-i18n.py",
     "test:unit": "node tests/unit.js",
