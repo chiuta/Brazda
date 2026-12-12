@@ -1,5 +1,14 @@
 # Jurnal de modificări — BRAZDA
 
+## 1.8.4 — 2026-12-13
+
+Audit adversarial din 13 decembrie 2026.
+
+- Reparație: scriptul principal al aplicației era blocat de propria politică CSP (hash-ul `sha256-…` rămăsese în urmă după relicențiere), deci pagina se încărca fără funcționalitate. Hash-urile au fost recalculate; verificat în Chrome la 320×640 și 1280×800, fără încălcări CSP și fără erori în consolă.
+- Securitate: un link de forma `?lang=constructor` (sau altă proprietate moștenită a obiectelor) nu mai oprește pornirea aplicației; limba din adresă și din stocarea locală se verifică strict.
+- Metadate: JSON-LD indică acum licența reală a depozitului (Apache-2.0, înainte «MIT») și autorul cu adresă.
+- SEO: `<link rel="canonical">`, Open Graph și Twitter Card completate (adresă, imagine, limbă), JSON-LD cu autor, licență și limbile interfeței, `<meta name="referrer">` unde lipsea, `robots.txt` și `sitemap.xml`. Blocul stă imediat după `<meta charset>`.
+
 ## 1.8.3 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
