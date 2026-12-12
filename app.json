@@ -18,8 +18,8 @@
   "storageKeys": [
     "brazda.lang"
   ],
-  "sizeBytes": 1000008,
-  "sha256": "8207a0e18e8ac20a9c82bbecd432e35d3ccfa14db7052039a9b2118572ed5dc0",
+  "sizeBytes": 1000057,
+  "sha256": "de7144c039354422bb8a0f64aa93b175bf5495bde85b35c9d523018f852028cd",
   "csp": {
     "present": true,
     "directives": {
