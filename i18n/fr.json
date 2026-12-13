@@ -580,5 +580,9 @@
  "k.src": "Résumé d’après l’article « Citind în stele » (Lire dans les étoiles) d’Adrian Bănuță (rubrique « Misiunea Voyager – 50 de ani », p. 016–019), réécrit avec nos propres mots.",
  "g.t": "Le disque en images",
  "g.c": "Photographies d’archives NASA/JPL du Disque d’or, tirées de l’article cité à l’étape 1. La pochette montre les dessins expliqués là.",
- "s12.29": "Un message radio envoyé maintenant vers Voyager 1 met un jour à arriver, et la réponse en met un autre : deux jours pour un « allô »."
+ "s12.29": "Un message radio envoyé maintenant vers Voyager 1 met un jour à arriver, et la réponse en met un autre : deux jours pour un « allô ».",
+ "ax.img": "Image",
+ "ax.wave": "Forme d’onde du signal",
+ "ax.ov": "Aperçu de tout l’enregistrement : les flèches déplacent le début de 0,1 s, Maj de 1 s",
+ "ax.ovw": "Aperçu du signal"
 }

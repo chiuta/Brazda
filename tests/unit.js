@@ -46,4 +46,12 @@ parts.forEach((p,i)=>p.fr.forEach((a,k)=>{const d=decode(sq,tr.starts[i]+k*W*H,H
  const e=earthPos((Date.UTC(2026,5,21)-Date.UTC(2000,0,1,12))/D);ok(Math.abs(Math.hypot(...e)/AUKM-1.016)<0.003,'Pământul la afeliu ~1,016 UA');
  const v2=voyState(1,Date.UTC(2026,10,14)).earth/AUKM;ok(v2>143&&v2<147,'V2 ~145 UA: '+v2.toFixed(2));
  ok(lightHMS(LDKM).join(':')==='24:0:0'||lightHMS(LDKM)[0]===24,'o zi-lumină = 24 h');}
+// 5. accesibilitate: fiecare <canvas> are rol + nume accesibil (data-ia aria-label), iar cheile există în toate limbile
+{const cvs=html.match(/<canvas\b[^>]*\bid="[^>]*>/g)||[];
+ const langs=['en','ro','fr','it','es','pt','de','hu'];
+ const dicts=langs.map(l=>JSON.parse(fs.readFileSync(path.join(__dirname,'..','i18n',l+'.json'),'utf8')));
+ for(const c of cvs){const m=/data-ia="aria-label:([^";]+)"/.exec(c);ok(/role="(img|slider)"/.test(c)&&m,'canvas fără nume accesibil: '+c);
+  dicts.forEach((d,i)=>ok(typeof d[m[1]]==='string'&&d[m[1]].length>2,'lipsește '+m[1]+' în '+langs[i]));}
+ ok(/id="s8ov"[^>]*>/.test(html)&&/role="slider" tabindex="0"[^>]*id="s8ov"/.test(html),'s8ov focalizabil');
+ console.log('canvas accesibile:',cvs.length);}
 console.log(n+' verificări unitare ok');

@@ -1,5 +1,10 @@
 # Jurnal de modificări — BRAZDA
 
+## Neversionat — 2026-12 (îmbunătățiri)
+
+- Accesibilitate: toate cele 13 canvasuri au rol și nume accesibil tradus în cele 8 limbi (`ax.*`); imaginea de ansamblu a înregistrării reale (pasul 9) se poate acum folosi de la tastatură (săgeți ±0,1 s, Shift ±1 s, Home/End) ca un glisor, cu inel de focalizare vizibil.
+- Teste: `tests/unit.js` verifică numele accesibile ale canvasurilor și paritatea cheilor în toate limbile.
+
 ## 1.8.4 — 2026-12-13
 
 Audit adversarial din 13 decembrie 2026.

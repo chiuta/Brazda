@@ -580,5 +580,9 @@
  "k.src": "Resumo baseado no artigo «Citind în stele» (A ler nas estrelas) de Adrian Bănuță (rubrica «Misiunea Voyager – 50 de ani», pp. 016–019), reescrito com palavras próprias.",
  "g.t": "O disco em imagens",
  "g.c": "Fotografias de arquivo NASA/JPL do Disco de Ouro, retiradas do artigo citado no passo 1. A capa mostra os desenhos aí explicados.",
- "s12.29": "Uma mensagem de rádio enviada agora para a Voyager 1 demora um dia a chegar e a resposta outro: dois dias para um «olá»."
+ "s12.29": "Uma mensagem de rádio enviada agora para a Voyager 1 demora um dia a chegar e a resposta outro: dois dias para um «olá».",
+ "ax.img": "Imagem",
+ "ax.wave": "Forma de onda do sinal",
+ "ax.ov": "Vista geral de toda a gravação: as setas movem o início 0,1 s, Shift 1 s",
+ "ax.ovw": "Vista geral do sinal"
 }

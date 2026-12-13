@@ -580,5 +580,9 @@
  "k.src": "Összefoglaló Adrian Bănuță „Citind în stele” (Olvasás a csillagokban) című cikke alapján („Misiunea Voyager – 50 de ani” rovat, 016–019. oldal), saját szavainkkal átírva.",
  "g.t": "A lemez képekben",
  "g.c": "NASA/JPL archív fényképek az Aranylemezről, az 1. lépésben említett cikkből átvéve. A borítón az ott elmagyarázott rajzok láthatók.",
- "s12.29": "A Voyager 1-nek most küldött rádióüzenet egy nap alatt ér oda, a válasz pedig még egy nap alatt: két nap egy „halló”."
+ "s12.29": "A Voyager 1-nek most küldött rádióüzenet egy nap alatt ér oda, a válasz pedig még egy nap alatt: két nap egy „halló”.",
+ "ax.img": "Kép",
+ "ax.wave": "A jel hullámformája",
+ "ax.ov": "A teljes felvétel áttekintése: a nyílbillentyűk 0,1 s-mal, a Shift 1 s-mal viszik odébb a kezdetet",
+ "ax.ovw": "A jel áttekintése"
 }

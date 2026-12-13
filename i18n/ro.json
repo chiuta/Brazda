@@ -580,5 +580,9 @@
  "k.src": "Rezumat după articolul „Citind în stele” de Adrian Bănuță (rubrica „Misiunea Voyager – 50 de ani”, pp. 016–019), rescris cu cuvinte proprii.",
  "g.t": "Discul în imagini",
  "g.c": "Fotografii de arhivă NASA/JPL ale Discului de Aur, preluate din articolul citat la pasul 1. Pe capac se văd desenele explicate acolo.",
- "s12.29": "Un mesaj radio trimis acum spre Voyager 1 ajunge într-o zi, iar răspunsul mai are nevoie de încă una: două zile pentru un „alo”."
+ "s12.29": "Un mesaj radio trimis acum spre Voyager 1 ajunge într-o zi, iar răspunsul mai are nevoie de încă una: două zile pentru un „alo”.",
+ "ax.img": "Imagine",
+ "ax.wave": "Forma de undă a semnalului",
+ "ax.ov": "Privire de ansamblu asupra întregii înregistrări: săgețile mută începutul cu 0,1 s, Shift cu 1 s",
+ "ax.ovw": "Privire de ansamblu asupra semnalului"
 }
