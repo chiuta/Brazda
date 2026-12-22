@@ -18,13 +18,13 @@
   "storageKeys": [
     "brazda.lang"
   ],
-  "sizeBytes": 1032877,
-  "sha256": "af47f21912ea78c6cd0d0f10777a2235f143dd5846f80e6c5daf759beeedc4de",
+  "sizeBytes": 1035315,
+  "sha256": "6e4332bad14e1816cb9af525ac3159083e88f75dac8b56c7cf5c5ec1db29cba9",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×5",
+      "script-src": "sha256×6",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "manifest-src": "'self'",
