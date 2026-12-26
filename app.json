@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "brazda",
   "name": "BRAZDA — decodorul Discului de Aur Voyager",
-  "version": "1.8.4",
-  "updated": "2026-12-13",
+  "version": "1.9.0",
+  "updated": "2026-12-26",
   "description": "Decodează pas cu pas Discul de Aur Voyager și codează unul nou pentru o sondă din 2026–2027. Vezi distanța lui Voyager 1 în direct. Offline, în 8 limbi.",
   "egress": [],
   "permissions": [
@@ -18,8 +18,8 @@
   "storageKeys": [
     "brazda.lang"
   ],
-  "sizeBytes": 1035301,
-  "sha256": "68f3e71fbde8aaf0979f6cac4a0d88eb15e2d6a7f430a999a59e6d732ebbb16a",
+  "sizeBytes": 1037867,
+  "sha256": "23d481fb7ba899b56a28c6946c980f479352c13cfbdaa6b48564dae1ff2ac370",
   "csp": {
     "present": true,
     "directives": {
